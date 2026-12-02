@@ -202,6 +202,9 @@
         <script>
             // Feature card tilt interaction - applies transform to the inner wrapper
                 (function(){
+                const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                const touchInput = window.matchMedia('(hover: none)').matches;
+                if (reducedMotion || touchInput) return;
                 const cards = document.querySelectorAll('.feature-card:not(.no-tilt)');
                 cards.forEach(card=>{
                     const inner = card.querySelector('.float-inner') || card;
@@ -229,6 +232,9 @@
         <script>
             // Global float-react script: makes .float-outer elements subtly react to cursor and scroll
             (function(){
+                const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                const touchInput = window.matchMedia('(hover: none)').matches;
+                if (reducedMotion || touchInput) return;
                 const els = Array.from(document.querySelectorAll('.float-outer'));
                 if(!els.length) return;
 

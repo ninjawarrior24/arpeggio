@@ -204,3 +204,86 @@
   body.page-portfolio .info-card p,
   body.page-portfolio .info-card li{font-size:.88rem;line-height:1.56}
 }
+
+
+/* Mobile interaction and motion refinements */
+@media (max-width:860px){
+  .nav-dropdown-toggle{
+    min-height:44px;
+    padding:8px 0;
+    text-align:left;
+  }
+  .site-nav a,
+  .nav-dropdown-toggle{
+    -webkit-tap-highlight-color:rgba(59,24,255,.12);
+  }
+  .site-nav a:focus-visible,
+  .nav-dropdown-toggle:focus-visible{
+    outline:2px solid var(--accent);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+}
+@media (max-width:640px){
+  /* The hero poster gives phones a fast, calm fallback instead of autoplay video. */
+  .hero-video,
+  .highlight-bg-video{
+    display:none;
+  }
+  .hero,
+  .highlight--video-bg{
+    background-image:linear-gradient(135deg,rgba(8,10,16,.82),rgba(8,10,16,.62)),url('../images/bppro.jpg');
+    background-size:cover;
+    background-position:center;
+  }
+  .hero{
+    min-height:0;
+    padding-bottom:30px;
+  }
+  .hero .hero-content{
+    padding-top:calc(var(--header-height) + 24px);
+  }
+  .hero h1{
+    text-wrap:balance;
+  }
+  .hero .cta,
+  .cta{
+    min-height:44px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .hero-app-bubble-label{
+    background:rgba(8,10,14,.72);
+  }
+  .highlight--video-bg{
+    background-color:#10131a;
+  }
+}
+@media (hover:none){
+  .feature-card:hover,
+  .home-partner-card:hover,
+  .hero-app-bubble:hover{
+    transform:none;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  *,
+  *::before,
+  *::after{
+    scroll-behavior:auto !important;
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+  }
+  .hero-video,
+  .highlight-bg-video{
+    display:none !important;
+  }
+}
+
+/* Collapsible Solutions submenu for touch devices */
+@media (max-width:860px){
+  .nav-dropdown-menu{display:none}
+  .nav-dropdown.is-open .nav-dropdown-menu{display:block}
+}
