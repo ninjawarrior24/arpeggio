@@ -19,7 +19,7 @@
       const payload = {
         name: String(values.get('name') || '').trim(),
         email: String(values.get('email') || '').trim(),
-        message: String(values.get('message') || '').trim(),
+        message: [String(values.get('message') || '').trim(), '', 'Project type: ' + String(values.get('project_type') || 'Not specified'), 'Stage: ' + String(values.get('project_stage') || 'Not specified'), 'Timeline: ' + String(values.get('timeline') || 'Not specified'), 'Budget: ' + String(values.get('budget') || 'Not specified'), 'Deliverables: ' + String(values.get('deliverables') || 'Not specified')].join('\n').slice(0, 5000),
         website: '',
         turnstileToken: String(values.get('cf-turnstile-response') || ''),
       };

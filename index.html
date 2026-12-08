@@ -21,7 +21,7 @@
 <meta property="og:type" content="website">
         <link rel="stylesheet" href="css/style.css?v=20260608" />
         <link rel="stylesheet" href="css/breakpoints.css?v=20260608" />
-  <link rel="stylesheet" href="css/refresh.css?v=20261205">
+  <link rel="stylesheet" href="css/refresh.css?v=20261208">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,8 +64,8 @@
         <main class="home-page">
   <section class="hero home-hero">
     <div class="hero-visual" aria-hidden="true"><div class="hero-visual-core"></div><div class="hero-visual-ring hero-visual-ring-a"></div><div class="hero-visual-ring hero-visual-ring-b"></div><div class="hero-visual-ring hero-visual-ring-c"></div><span class="hero-visual-point point-a"></span><span class="hero-visual-point point-b"></span><span class="hero-visual-point point-c"></span></div>
-    <video class="hero-video" autoplay muted loop playsinline poster="images/bppro.jpg" aria-hidden="true">
-      <source src="videos/dallasspin.mp4" type="video/mp4">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="images/arpeggio-stadium-aerial.jpg" aria-hidden="true">
+      <source src="videos/stadiumvideo.mp4" type="video/mp4">
     </video>
     <div class="container">
       <div class="hero-content">
@@ -128,6 +128,7 @@
         </div>
         <a class="text-link" href="portfolio.html">View all work</a>
       </div>
+      <div class="home-stadium-feature"><a href="portfolio.html#arpeggio-stadium" class="home-stadium-image"><img src="images/arpeggio-stadium-aerial.jpg" alt="Aerial view into the Arpeggio Stadium concept" loading="lazy"></a><div class="home-stadium-copy"><p class="section-kicker">Featured / Stadium concept</p><h3>Arpeggio Stadium</h3><p>Explore a 3D stadium environment with integrated perimeter and lighting board concepts featuring South Star Systems.</p><a class="card-link" href="portfolio.html#arpeggio-stadium">Explore the stadium concept</a></div></div>
       <div class="home-work-grid">
         <article class="home-work-card">
           <a class="home-work-media" href="portfolio.html#branson-bourbon-house">
@@ -237,6 +238,13 @@
   <input id="home-contact-name" name="name" type="text" autocomplete="name" maxlength="120" required>
   <label for="home-contact-email">Email</label>
   <input id="home-contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+  <div class="inquiry-grid">
+    <div class="inquiry-field"><label for="home-contact-type">What are you working on?</label><select id="home-contact-type" name="project_type" required><option value="" selected disabled>Select a project type</option><option>3D environment or stadium</option><option>Unreal Engine or Blender production</option><option>AR / VR / interactive experience</option><option>Website or digital platform</option><option>Strategy or partnership</option><option>Something else</option></select></div>
+    <div class="inquiry-field"><label for="home-contact-stage">Where are you in the process?</label><select id="home-contact-stage" name="project_stage"><option value="">Select a stage (optional)</option><option>Exploring an idea</option><option>Planning and scoping</option><option>Ready to build</option><option>Improving existing work</option></select></div>
+    <div class="inquiry-field"><label for="home-contact-timeline">When would you like to start?</label><select id="home-contact-timeline" name="timeline"><option value="">Select timing (optional)</option><option>As soon as practical</option><option>Within 1–3 months</option><option>Later this year</option><option>Still deciding</option></select></div>
+    <div class="inquiry-field"><label for="home-contact-budget">Estimated budget</label><select id="home-contact-budget" name="budget"><option value="">Prefer not to say</option><option>Under $5,000</option><option>$5,000–$15,000</option><option>$15,000–$50,000</option><option>$50,000+</option><option>Need help scoping</option></select></div>
+  </div>
+  <div class="inquiry-field"><label for="home-contact-deliverables">What do you need made?</label><input id="home-contact-deliverables" name="deliverables" type="text" maxlength="240" placeholder="e.g. a stadium walkthrough, 3D assets, an interactive demo"></div>
   <label for="home-contact-message">Message</label>
   <textarea id="home-contact-message" name="message" rows="6" maxlength="5000" required></textarea>
   <div class="contact-honeypot" aria-hidden="true">
@@ -248,7 +256,7 @@
   <button class="cta" type="submit">Send Message</button>
 </form><script src="js/contact-config.js?v=20261109"></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script src="js/contact-form.js?v=20261109"></script>
+<script src="js/contact-form.js?v=20261208"></script>
 </div>
                             </div>
                         </section>

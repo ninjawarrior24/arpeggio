@@ -21,7 +21,7 @@
 <meta property="og:type" content="website">
     <link rel="stylesheet" href="css/style.css?v=20260608" />
     <link rel="stylesheet" href="css/breakpoints.css?v=20260608" />
-  <link rel="stylesheet" href="css/refresh.css?v=20261205">
+  <link rel="stylesheet" href="css/refresh.css?v=20261208">
   </head>
   <body>
     <header class="site-header">
@@ -53,9 +53,9 @@
 
     <main>
       <div class="container">
-        <h1>Let's Work Together</h1>
+        <div class="contact-intro"><p class="section-kicker">Start a conversation</p><h1>Let’s build what comes next.</h1><p>Tell us what you’re imagining. A few details help us understand the work and respond with a useful next step.</p></div>
         <div class="card">
-          <p class="muted">Ready to take your business to the next level? Get in touch with us today to discover how Arpeggio Resources LLC can help you achieve your goals.</p>
+          <h2>Tell us about the project</h2><p class="muted">For a 3D, Unreal, or Blender project, describe the environment, assets, audience, and the format you need. For other work, tell us the outcome you want.</p>
 
           <style>
 .arpeggio-contact-form{display:grid;gap:12px;max-width:640px;margin-top:18px}
@@ -74,6 +74,13 @@
   <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="120" required>
   <label for="contact-email">Email</label>
   <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+  <div class="inquiry-grid">
+    <div class="inquiry-field"><label for="contact-type">What are you working on?</label><select id="contact-type" name="project_type" required><option value="" selected disabled>Select a project type</option><option>3D environment or stadium</option><option>Unreal Engine or Blender production</option><option>AR / VR / interactive experience</option><option>Website or digital platform</option><option>Strategy or partnership</option><option>Something else</option></select></div>
+    <div class="inquiry-field"><label for="contact-stage">Where are you in the process?</label><select id="contact-stage" name="project_stage"><option value="">Select a stage (optional)</option><option>Exploring an idea</option><option>Planning and scoping</option><option>Ready to build</option><option>Improving existing work</option></select></div>
+    <div class="inquiry-field"><label for="contact-timeline">When would you like to start?</label><select id="contact-timeline" name="timeline"><option value="">Select timing (optional)</option><option>As soon as practical</option><option>Within 1–3 months</option><option>Later this year</option><option>Still deciding</option></select></div>
+    <div class="inquiry-field"><label for="contact-budget">Estimated budget</label><select id="contact-budget" name="budget"><option value="">Prefer not to say</option><option>Under $5,000</option><option>$5,000–$15,000</option><option>$15,000–$50,000</option><option>$50,000+</option><option>Need help scoping</option></select></div>
+  </div>
+  <div class="inquiry-field"><label for="contact-deliverables">What do you need made?</label><input id="contact-deliverables" name="deliverables" type="text" maxlength="240" placeholder="e.g. a stadium walkthrough, 3D assets, an interactive demo"></div>
   <label for="contact-message">Message</label>
   <textarea id="contact-message" name="message" rows="6" maxlength="5000" required></textarea>
   <div class="contact-honeypot" aria-hidden="true">
@@ -86,7 +93,7 @@
 </form>
 <script src="js/contact-config.js?v=20261109"></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script src="js/contact-form.js?v=20261109"></script>
+<script src="js/contact-form.js?v=20261208"></script>
 
         </div>
       </div>
