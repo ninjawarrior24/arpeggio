@@ -1,7 +1,26 @@
 (() => {
+  // A link such as contact.html?package=flythrough fills in the first answers.
+  const PACKAGES = {
+    stills: '4K pictures of a venue',
+    flythrough: 'Flythrough video',
+    'bond-set': 'Bond or fundraising set',
+    'walk-around': 'Walk-around app',
+    game: 'Playable branded game',
+    drawings: 'Concept drawing set',
+    venue: 'Stadium or venue visualization',
+  };
+  const wanted = PACKAGES[new URLSearchParams(location.search).get('package')];
+
   document.querySelectorAll('form[data-contact-form]').forEach((form) => {
     const submit = form.querySelector('[type="submit"]');
     const status = form.querySelector('.form-status');
+
+    if (wanted) {
+      const type = form.elements.project_type;
+      const made = form.elements.deliverables;
+      if (type && !type.value) type.value = '3D environment or stadium';
+      if (made && !made.value) made.value = wanted;
+    }
 
     function show(message, isError = true) {
       status.textContent = message;
